@@ -3,7 +3,7 @@
 A Christmas party game in the spirit of the Swedish TV show *Så ska det låta*. Each round shows
 five face-down cards, and each card hides one word of a line from a Christmas song. Teams open
 cards one at a time and try to name the song. Two of the five cards are red: open one of those
-and the question passes to the other team (with a sad trombone "wuh-WOMP"). It is one static
+and the question passes to the other team (with a low "womp"). It is one static
 page, made for a laptop on a TV in fullscreen and driven from the keyboard.
 
 The interface text is in Swedish.

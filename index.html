@@ -760,8 +760,8 @@
     } catch (e) { ac = null; }
     return ac;
   }
-  // Syntetiskt "wuh-WOMP" i tuba-/trumpetstil: två sågtandston med filter som öppnar sig ("bwah"),
-  // en kort låg ton följd av en högre som sväller. Ingen ljudfil behövs.
+  // Syntetiskt "womp" i tuba-/trumpetstil: en låg sågtandston med filter som öppnar sig ("bwah").
+  // Ingen ljudfil behövs.
   function brassNote(c, out, t, f1, dur, env, bright, scoop) {
     const filt = c.createBiquadFilter();
     filt.type = 'lowpass'; filt.Q.value = 2.5;
@@ -793,10 +793,7 @@
     const out = c.createGain();
     out.gain.value = 0.32;
     out.connect(c.destination);
-    // 1: kort, lägre ton som klingar av
     brassNote(c, out, t, 98, 0.44, [[0.04, 0.9], [0.18, 0.55], [0.38, 0.3]], 11, 0.92);
-    // 2: högre ton som sväller och släpper
-    brassNote(c, out, t + 0.46, 175, 0.42, [[0.05, 0.55], [0.3, 1.0], [0.38, 0.85]], 9, 0.9);
   }
 
   function toggle(i) {
